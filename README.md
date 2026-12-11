@@ -11,6 +11,6 @@ Thirty chapters for software engineers who are starting out. One small example, 
 - File: Plain-Systems-Part-1.pdf (88 pages)
 - Status: draft for review. Not yet released.
 
-## Licence
+## License
 
-To be added before release.
+CC BY-NC-ND 4.0. See LICENSE.md.
